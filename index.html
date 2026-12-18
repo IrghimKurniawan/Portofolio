@@ -8,7 +8,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap"
     rel="stylesheet" />
-    <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css">
   <title>Irghi Maulaya — Portfolio</title>
 </head>
 
@@ -38,8 +38,13 @@
     <div class="home-content">
       <h1>Hi, It's <span>Irghi</span></h1>
       <div class="typing-text"><span id="typingEl"></span><span class="cursor-blink"></span></div>
-      <p>I am a passionate developer specializing in Backend, Frontend, and Mobile Development. I build secure, scalable
-        web applications and responsive mobile apps using Laravel, JavaScript, and Flutter.</p>
+      <p class="home-description">
+        I'm a Full Stack Developer passionate about
+        building responsive websites, scalable web
+        applications, and cross-platform mobile apps.
+        Experienced with Laravel, JavaScript, MySQL,
+        and Flutter.
+      </p>
       <div class="social-icons">
         <a href="https://www.linkedin.com/in/irghi-maulaya-kurniawan-1586b3344" target="_blank"><i
             class="fa-brands fa-linkedin"></i></a>
@@ -49,6 +54,12 @@
     </div>
     <div class="home-img">
       <img src="image/anime1-removebg-preview (1).png" alt="Profile Picture" />
+    </div>
+    <div class="home-buttons">
+      <a href="#project" class="btn">View Projects</a>
+      <a href="assets/cv-irghi.pdf" class="btn" download>
+        Download CV
+      </a>
     </div>
   </section>
 
@@ -196,13 +207,6 @@
         <p>Learned web and application development using HTML, CSS, JavaScript, Laravel, and basic mobile development
           with Flutter. Successfully completed a six-month internship program.</p>
       </div>
-      <div class="education-item reveal">
-        <span class="edu-year">2026 — 2029</span>
-        <h2>Universitas Informatika</h2>
-        <h3>Sistem Informasi</h3>
-        <p>Pursuing a degree in Information Systems with a focus on software development, database management, and IT
-          project management to enhance technical skills and industry knowledge.</p>
-      </div>
     </div>
   </section>
 
@@ -346,7 +350,7 @@
 
     /* ── TYPING ── */
     const typingEl = document.getElementById('typingEl');
-    const words = ['Frontend Developer'];
+    const words = ['Full Stack Developer'];
     let wi = 0, ci = 0, deleting = false;
     function type() {
       const word = words[wi];
